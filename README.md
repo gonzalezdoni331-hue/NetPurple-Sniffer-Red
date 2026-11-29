@@ -1,3 +1,4 @@
+Markdown
 # NetPurple Enterprise // Web & DNS Traffic Analyzer
 
 Herramienta de monitoreo y análisis visual de tráfico web (`HTTP`, `HTTPS` sobre TCP/QUIC) y consultas `DNS` en tiempo real, desarrollada en **Python** con **Scapy**, **Streamlit** y **Plotly**.
@@ -31,3 +32,16 @@ Clona el repositorio y entra a la carpeta del proyecto:
 ```bash
 git clone [https://github.com/gonzalezdoni331-hue/NetPurple-Sniffer-Red.git](https://github.com/gonzalezdoni331-hue/NetPurple-Sniffer-Red.git)
 cd NetPurple-Sniffer-Red
+Instala las dependencias:
+
+Bash
+pip install -r requirements.txt
+Ejecución
+Con VS Code o tu terminal abierta como Administrador, ejecuta un solo comando:
+
+Bash
+streamlit run netpurple_app.py
+Se abrirá automáticamente la interfaz web en tu navegador (http://localhost:8501).
+
+Uso responsable
+Este proyecto fue creado con fines educativos y de aprendizaje en redes y ciberseguridad. Utilízalo únicamente en redes y dispositivos propios o sobre los que cuentes con autorización explícita.
