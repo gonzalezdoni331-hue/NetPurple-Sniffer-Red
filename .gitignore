@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+captura.csv
+netpurple_export_*.csv
+.streamlit/
